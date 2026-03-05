@@ -1,0 +1,7 @@
+{'ISSUE_ID': 1, 'ISSUE': 'pot hole', 'STATE': 'Karnataka', 'CITY': 'Banglore', 'ADDRESS': 'Basavanagudi', 'IMAGE': '', 'PRIORITY': 'LOW', 'VOTES': 5, 'STATUS': 'Pending'}
+{'ISSUE_ID': 2, 'ISSUE': '', 'STATE': '', 'CITY': '', 'ADDRESS': '', 'IMAGE': '', 'PRIORITY': 'LOW', 'VOTES': 2, 'STATUS': 'Reported', 'EXPECTED_DATE': 'Not Assigned'}
+{'ISSUE_ID': 3, 'ISSUE': 'pothole', 'STATE': 'Karnataka', 'CITY': 'Bengaluru', 'ADDRESS': 'Basavanagudi', 'PRIORITY': 'HIGH', 'STATUS': 'Reported', 'EXPECTED_DATE': 'Not Assigned', 'TIMELINE': ['Reported']}
+{'ISSUE_ID': 4, 'ISSUE': 'pothole', 'STATE': 'Karnataka', 'CITY': 'Bengaluru', 'ADDRESS': 'Basavanagudi', 'PRIORITY': 'HIGH', 'STATUS': 'Reported', 'EXPECTED_DATE': 'Not Assigned', 'TIMELINE': ['Reported']}
+{'ISSUE_ID': 5, 'ISSUE': 'potholes', 'STATE': 'tamilnadu', 'CITY': 'chennai', 'ADDRESS': '123', 'PRIORITY': 'HIGH', 'STATUS': 'Reported', 'EXPECTED_DATE': 'Not Assigned', 'TIMELINE': ['Reported']}
+{'ISSUE_ID': 6, 'ISSUE': 'pothole', 'STATE': 'tamilnadu', 'CITY': 'chennai', 'ADDRESS': '123', 'PRIORITY': 'HIGH', 'STATUS': 'Reported', 'EXPECTED_DATE': 'Not Assigned', 'TIMELINE': ['Reported']}
+{'ISSUE_ID': 7, 'ISSUE': 'pothole', 'STATE': 'tamil nadu', 'CITY': 'chennai', 'ADDRESS': '123', 'PRIORITY': 'HIGH', 'STATUS': 'Reported', 'EXPECTED_DATE': 'Not Assigned', 'TIMELINE': ['Reported']}
